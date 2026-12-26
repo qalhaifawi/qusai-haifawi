@@ -1,1 +1,0 @@
-first i have downloaded tree by that "sudo apt" then i have created ros2 file useing "mkdir -p ros2_workspace/src" the i entered ros2 be usind "cd" and created the two file with mkdir then i used touch so creat README.md file then i went to then i typed "cd .." tp go back and want for "config" foulder and the i have used touch to create this file.
